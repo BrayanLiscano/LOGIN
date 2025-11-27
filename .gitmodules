@@ -1,0 +1,6 @@
+[submodule "FRONT"]
+	path = FRONT
+	url = https://github.com/BrayanLiscano/front.git
+[submodule "BACK"]
+	path = BACK
+	url = https://github.com/BrayanLiscano/backent.git
